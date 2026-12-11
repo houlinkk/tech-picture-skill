@@ -1,0 +1,146 @@
+{
+  "summary": {
+    "counts": {
+      "pass": 18,
+      "warn": 0,
+      "fail": 0,
+      "skip": 0
+    },
+    "fails": [],
+    "warns": []
+  },
+  "checks": [
+    {
+      "id": "text_inside_page",
+      "severity": "fail",
+      "status": "pass",
+      "detail": "0 text item(s) outside the canvas",
+      "items": []
+    },
+    {
+      "id": "min_font_size",
+      "severity": "fail",
+      "status": "pass",
+      "detail": "smallest text 5.40 pt (journal floor 5 pt)"
+    },
+    {
+      "id": "min_line_width",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "thinnest stroke 0.40 pt (floor 0.25 pt)"
+    },
+    {
+      "id": "node_overlap",
+      "severity": "fail",
+      "status": "pass",
+      "detail": "0 overlapping node pair(s)"
+    },
+    {
+      "id": "edge_node_clearance",
+      "severity": "fail",
+      "status": "pass",
+      "detail": "0 edge segment(s) crossing a node box"
+    },
+    {
+      "id": "edge_crossings",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "0 edge crossing(s)",
+      "threshold": "0 ideal; >6 review"
+    },
+    {
+      "id": "label_fit",
+      "severity": "fail",
+      "status": "pass",
+      "detail": "0 node label(s) overflow their box",
+      "items": []
+    },
+    {
+      "id": "marker_presence",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "markers are drawn from the relation kind table (triangle = activation/flow, bar = inhibition, open circle = catalysis, none = association)"
+    },
+    {
+      "id": "relation_kinds",
+      "severity": "fail",
+      "status": "pass",
+      "detail": "relation kinds used: ['activate', 'assoc', 'inhibit']",
+      "unknown": []
+    },
+    {
+      "id": "feedback_edges",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "0 feedback edge(s) routed on the margin"
+    },
+    {
+      "id": "svg_text_is_text",
+      "severity": "fail",
+      "status": "pass",
+      "detail": "12 <text> nodes for 12 text primitives"
+    },
+    {
+      "id": "svg_layers",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "7 named layers in the SVG"
+    },
+    {
+      "id": "svg_units",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "physical width/height declared in mm"
+    },
+    {
+      "id": "spec_integrity",
+      "severity": "fail",
+      "status": "pass",
+      "detail": "every edge resolved to declared nodes",
+      "items": []
+    },
+    {
+      "id": "label_grounding",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "0 label(s) not found verbatim in the sources",
+      "policy": "advisory (set strict_grounding to block)"
+    },
+    {
+      "id": "number_grounding",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "0 numeric token(s) checked, 0 unverified",
+      "items": []
+    },
+    {
+      "id": "source_locators",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "6 entities, 5 relations; missing locator: 0 / 0"
+    },
+    {
+      "id": "font_available",
+      "severity": "warn",
+      "status": "pass",
+      "detail": "requested Arial, resolved Arial"
+    }
+  ],
+  "font": {
+    "requested": "Arial",
+    "resolved": "Arial",
+    "available": true,
+    "stack": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Nimbus Sans",
+      "DejaVu Sans"
+    ]
+  },
+  "colour_space": {
+    "status": "rgb",
+    "detail": "all exports are sRGB; CMYK separations are not produced (convert with the publisher's profile if required)",
+    "png_mode": null
+  }
+}

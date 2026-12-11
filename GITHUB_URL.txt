@@ -1,0 +1,1 @@
+待补充：本作品尚未发布到公开 GitHub 仓库。提交者选择先提交正文评审，公开链接后补；补齐时请把本行替换为仓库或目录的完整链接（例如 https://github.com/<user>/<repo>/tree/main/figforge），并在第二行写本次提交目录中的相对路径（SKILL.md）。

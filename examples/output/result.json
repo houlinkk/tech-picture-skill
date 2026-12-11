@@ -1,0 +1,296 @@
+{
+  "case_id": "demo-example",
+  "status": "ok",
+  "figure_type": "mechanism",
+  "canvas_mm": [
+    64.94,
+    102.95
+  ],
+  "outputs": {
+    "editable_source": {
+      "spec": "spec.normalized.json",
+      "svg": "figure.svg",
+      "layers": "figure.svg carries named layers (regions/nodes/edges/arrows/labels/legend) and live text"
+    },
+    "exports": [
+      {
+        "format": "svg",
+        "path": "figure.svg",
+        "role": "editable vector source (layered, live text)",
+        "bytes": 11796,
+        "sha256": "9d3cbb08dff29c3f7088f5c0f9b833593d728d37bc78675b81e6c9f3f0c1a3f5",
+        "size_mm": [
+          64.94,
+          102.95
+        ]
+      }
+    ],
+    "preview": "preview.png"
+  },
+  "elements": [
+    {
+      "id": "ligand",
+      "label": "Ligand",
+      "type": "molecule",
+      "sources": [
+        {
+          "locator": "example",
+          "quote": ""
+        }
+      ]
+    },
+    {
+      "id": "receptor",
+      "label": "Receptor",
+      "type": "process",
+      "sources": [
+        {
+          "locator": "example",
+          "quote": ""
+        }
+      ]
+    },
+    {
+      "id": "kinase_a",
+      "label": "Kinase A",
+      "type": "process",
+      "sources": [
+        {
+          "locator": "example",
+          "quote": ""
+        }
+      ]
+    },
+    {
+      "id": "kinase_b",
+      "label": "Kinase B",
+      "type": "process",
+      "sources": [
+        {
+          "locator": "example",
+          "quote": ""
+        }
+      ]
+    },
+    {
+      "id": "inhibitor",
+      "label": "Inhibitor X",
+      "type": "inhibitor",
+      "sources": [
+        {
+          "locator": "example",
+          "quote": ""
+        }
+      ]
+    },
+    {
+      "id": "phenotype",
+      "label": "Proliferation",
+      "type": "phenotype",
+      "sources": [
+        {
+          "locator": "example",
+          "quote": ""
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "ligand",
+      "to": "receptor",
+      "kind": "assoc",
+      "verb": "",
+      "direction": "upstream->downstream",
+      "evidence": "example"
+    },
+    {
+      "from": "receptor",
+      "to": "kinase_a",
+      "kind": "activate",
+      "verb": "activates",
+      "direction": "upstream->downstream",
+      "evidence": "example"
+    },
+    {
+      "from": "kinase_a",
+      "to": "kinase_b",
+      "kind": "activate",
+      "verb": "activates",
+      "direction": "upstream->downstream",
+      "evidence": "example"
+    },
+    {
+      "from": "inhibitor",
+      "to": "kinase_a",
+      "kind": "inhibit",
+      "verb": "inhibits",
+      "direction": "upstream->downstream",
+      "evidence": "example"
+    },
+    {
+      "from": "kinase_b",
+      "to": "phenotype",
+      "kind": "activate",
+      "verb": "promotes",
+      "direction": "upstream->downstream",
+      "evidence": "example"
+    }
+  ],
+  "legend": [],
+  "data_mapping": null,
+  "checks": {
+    "summary": {
+      "counts": {
+        "pass": 18,
+        "warn": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "fails": [],
+      "warns": []
+    },
+    "items": [
+      {
+        "id": "text_inside_page",
+        "severity": "fail",
+        "status": "pass",
+        "detail": "0 text item(s) outside the canvas"
+      },
+      {
+        "id": "min_font_size",
+        "severity": "fail",
+        "status": "pass",
+        "detail": "smallest text 5.40 pt (journal floor 5 pt)"
+      },
+      {
+        "id": "min_line_width",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "thinnest stroke 0.40 pt (floor 0.25 pt)"
+      },
+      {
+        "id": "node_overlap",
+        "severity": "fail",
+        "status": "pass",
+        "detail": "0 overlapping node pair(s)"
+      },
+      {
+        "id": "edge_node_clearance",
+        "severity": "fail",
+        "status": "pass",
+        "detail": "0 edge segment(s) crossing a node box"
+      },
+      {
+        "id": "edge_crossings",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "0 edge crossing(s)",
+        "threshold": "0 ideal; >6 review"
+      },
+      {
+        "id": "label_fit",
+        "severity": "fail",
+        "status": "pass",
+        "detail": "0 node label(s) overflow their box"
+      },
+      {
+        "id": "marker_presence",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "markers are drawn from the relation kind table (triangle = activation/flow, bar = inhibition, open circle = catalysis, none = association)"
+      },
+      {
+        "id": "relation_kinds",
+        "severity": "fail",
+        "status": "pass",
+        "detail": "relation kinds used: ['activate', 'assoc', 'inhibit']",
+        "unknown": []
+      },
+      {
+        "id": "feedback_edges",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "0 feedback edge(s) routed on the margin"
+      },
+      {
+        "id": "svg_text_is_text",
+        "severity": "fail",
+        "status": "pass",
+        "detail": "12 <text> nodes for 12 text primitives"
+      },
+      {
+        "id": "svg_layers",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "7 named layers in the SVG"
+      },
+      {
+        "id": "svg_units",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "physical width/height declared in mm"
+      },
+      {
+        "id": "spec_integrity",
+        "severity": "fail",
+        "status": "pass",
+        "detail": "every edge resolved to declared nodes"
+      },
+      {
+        "id": "label_grounding",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "0 label(s) not found verbatim in the sources",
+        "policy": "advisory (set strict_grounding to block)"
+      },
+      {
+        "id": "number_grounding",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "0 numeric token(s) checked, 0 unverified"
+      },
+      {
+        "id": "source_locators",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "6 entities, 5 relations; missing locator: 0 / 0"
+      },
+      {
+        "id": "font_available",
+        "severity": "warn",
+        "status": "pass",
+        "detail": "requested Arial, resolved Arial"
+      }
+    ]
+  },
+  "sources": {
+    "case": null,
+    "corpus_files": [],
+    "corpus_chars": 0,
+    "grounding": {
+      "labels_checked": 10,
+      "labels_not_found": [],
+      "title_in_source": null,
+      "numbers_checked": 0,
+      "numbers_not_found": [],
+      "corpus_chars": 0,
+      "corpus_files": []
+    }
+  },
+  "uncertainty": [
+    {
+      "kind": "no_source_text",
+      "detail": "no readable source text was found under the case input",
+      "impact": "grounding checks were skipped; labels are unverified"
+    }
+  ],
+  "change_record": {
+    "spec_sha256": "b57b3f596f55ef3fd4588d6c9e5ec1bf788f8fb37fa12a2af6e95af4f1cc5fe6",
+    "edits": [],
+    "generator": "figforge 1.0.0"
+  },
+  "notes": [
+    "synthetic demonstration input, not a case result"
+  ]
+}

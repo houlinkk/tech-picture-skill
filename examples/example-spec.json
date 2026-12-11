@@ -1,0 +1,25 @@
+{
+  "case_id": "demo-example",
+  "title": "Synthetic example: signal-relay schematic (illustrative only)",
+  "figure": { "type": "mechanism" },
+  "nodes": [
+    { "id": "ligand", "label": "Ligand", "kind": "molecule", "sublabel": "synthetic", "source": "example" },
+    { "id": "receptor", "label": "Receptor", "kind": "process", "source": "example" },
+    { "id": "kinase_a", "label": "Kinase A", "kind": "process", "source": "example" },
+    { "id": "kinase_b", "label": "Kinase B", "kind": "process", "source": "example" },
+    { "id": "inhibitor", "label": "Inhibitor X", "kind": "inhibitor", "source": "example" },
+    { "id": "phenotype", "label": "Proliferation", "kind": "phenotype", "source": "example" }
+  ],
+  "edges": [
+    { "src": "ligand", "dst": "receptor", "kind": "assoc", "source": "example" },
+    { "src": "receptor", "dst": "kinase_a", "verb": "activates", "kind": "activate", "source": "example" },
+    { "src": "kinase_a", "dst": "kinase_b", "verb": "activates", "kind": "activate", "source": "example" },
+    { "src": "inhibitor", "dst": "kinase_a", "verb": "inhibits", "kind": "inhibit", "source": "example" },
+    { "src": "kinase_b", "dst": "phenotype", "verb": "promotes", "kind": "activate", "source": "example" }
+  ],
+  "regions": [
+    { "id": "extracellular", "label": "Extracellular", "members": ["ligand"], "fill": "#F4F7FA", "source": "example" },
+    { "id": "intracellular", "label": "Intracellular", "members": ["receptor", "kinase_a", "kinase_b", "inhibitor", "phenotype"], "fill": "#FBFBF7", "source": "example" }
+  ],
+  "legend": []
+}
